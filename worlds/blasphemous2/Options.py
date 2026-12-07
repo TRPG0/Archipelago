@@ -43,6 +43,7 @@ class StartingWeapon(Choice):
     option_veredicto = 0
     option_sarmiento_and_centella = 2
     option_mea_culpa = 3
+    option_embrujo = 4
     default = "random"
 
     @classmethod

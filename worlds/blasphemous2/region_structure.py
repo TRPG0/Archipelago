@@ -80,6 +80,7 @@ regions = [
             "Z0503.l4",
             "Z0506.i0",
             "Z0511.l0",
+            "Z0513.i0",
             "Z05BZ01.i0.a",
             "Z05BZ01.i0.b",
             "Z05BZ01.l0",
@@ -125,7 +126,7 @@ regions = [
             "Z0823.a0",
             "Z0826.l13",
             "Z0829.l2",
-            "Z0830.l7",
+            "Z0830.l6",
             "Z0832.l5",
             "Z0835.l7",
             "Z0836.i0",
@@ -313,6 +314,7 @@ regions = [
             "Z2719.l5",
             "Z2724.l12",
             "Z2731.l2",
+            "Z2735.i7",
             "Z2735.r7",
             "Z2741.i0",
             "Z2743.i0",
@@ -325,6 +327,7 @@ regions = [
             "Z2815.l13",
             "Z2816.i7",
             "Z2823.l22",
+            "Z2827.i7",
             "Z2827.r7",
             "Z2828.i17",
             "Z2828.l15",
@@ -333,7 +336,59 @@ regions = [
             "Z2829.l23",
             "Z2834.l0",
             "Z2835.i0",
-            "Z2835.l12"
+            "Z2835.l12",
+            "Z2904.i0",
+            "Z2913.l0",
+            "Z3002.l5",
+            "Z3002.l6",
+            "Z3004.l5",
+            "Z3007.l5",
+            "Z3008.l11",
+            "Z3012.l6",
+            "Z3014.l8",
+            "Z3016.l1",
+            "Z3017.l0",
+            "Z3018.l13",
+            "Z3020.l0",
+            "Z3024.l4",
+            "Z3024.l5",
+            "Z3027.w0",
+            "Z3101.l4",
+            "Z3105.l2",
+            "Z3107.l6",
+            "Z3107.l8",
+            "Z3110.l16",
+            "Z3111.l2",
+            "Z3114.l15",
+            "Z3115.l1",
+            "Z3116.l9",
+            "Z3118.l6",
+            "Z3120.l5",
+            "Z3122.l5",
+            "Z3123.l4",
+            "Z3124.l0",
+            "Z3127.l0",
+            "Z3201.l10",
+            "Z3201.l13",
+            "Z3204.l2",
+            "Z3205.i0",
+            "Z3207.l5",
+            "Z3210.l7",
+            "Z3211.l2",
+            "Z3213.l14",
+            "Z3215.l0",
+            "Z3219.l1",
+            "Z3225.l0",
+            "Z3227.l2",
+            "Z3229.l0",
+            "Z3230.l6",
+            "Z3232.l7",
+            "Z3237.l1",
+            "Z3239.w0",
+            "Z3602.l0",
+            "Z3603.l5",
+            "Z3605.l0",
+            "Z3607.l2"
         ],
         "transitions": []
     }
@@ -1517,6 +1572,20 @@ locations = [
         "is_event": False
     },
     {
+        "name": "Z0513.i0",
+        "logic": [
+            {
+                "item_requirements": [
+                    "doublejump"
+                ],
+                "location_requirements": [],
+                "region_requirements": [],
+                "state_modifiers": []
+            }
+        ],
+        "is_event": False
+    },
+    {
         "name": "Z05BZ01.i0.a",
         "logic": [],
         "is_event": False
@@ -2198,7 +2267,7 @@ locations = [
         "is_event": False
     },
     {
-        "name": "Z0830.l7",
+        "name": "Z0830.l6",
         "logic": [
             {
                 "item_requirements": [
@@ -5606,6 +5675,30 @@ locations = [
         "is_event": False
     },
     {
+        "name": "Z2735.i7",
+        "logic": [
+            {
+                "item_requirements": [
+                    "wallclimb",
+                    "doublejump",
+                    "airdash",
+                    "ringclimb",
+                    "glasswalk",
+                    "censer",
+                    "rapier",
+                    "rosaryfx",
+                    "meaculpa",
+                    "mudkey",
+                    "ceramickey"
+                ],
+                "location_requirements": [],
+                "region_requirements": [],
+                "state_modifiers": []
+            }
+        ],
+        "is_event": False
+    },
+    {
         "name": "Z2735.r7",
         "logic": [
             {
@@ -5894,6 +5987,30 @@ locations = [
         "is_event": False
     },
     {
+        "name": "Z2827.i7",
+        "logic": [
+            {
+                "item_requirements": [
+                    "wallclimb",
+                    "doublejump",
+                    "airdash",
+                    "ringclimb",
+                    "glasswalk",
+                    "censer",
+                    "rapier",
+                    "rosaryfx",
+                    "meaculpa",
+                    "mudkey",
+                    "ceramickey"
+                ],
+                "location_requirements": [],
+                "region_requirements": [],
+                "state_modifiers": []
+            }
+        ],
+        "is_event": False
+    },
+    {
         "name": "Z2827.r7",
         "logic": [
             {
@@ -6101,6 +6218,1254 @@ locations = [
                     "meaculpa",
                     "mudkey",
                     "ceramickey"
+                ],
+                "location_requirements": [],
+                "region_requirements": [],
+                "state_modifiers": []
+            }
+        ],
+        "is_event": False
+    },
+    {
+        "name": "Z2904.i0",
+        "logic": [
+            {
+                "item_requirements": [
+                    "wallclimb",
+                    "doublejump",
+                    "airdash",
+                    "ringclimb",
+                    "glasswalk",
+                    "censer",
+                    "rapier",
+                    "rosaryfx",
+                    "whip",
+                    "lamp",
+                    "brokenring"
+                ],
+                "location_requirements": [],
+                "region_requirements": [],
+                "state_modifiers": []
+            }
+        ],
+        "is_event": False
+    },
+    {
+        "name": "Z2913.l0",
+        "logic": [
+            {
+                "item_requirements": [
+                    "wallclimb",
+                    "doublejump",
+                    "airdash",
+                    "ringclimb",
+                    "glasswalk",
+                    "censer",
+                    "rapier",
+                    "rosaryfx",
+                    "whip",
+                    "lamp",
+                    "brokenring"
+                ],
+                "location_requirements": [],
+                "region_requirements": [],
+                "state_modifiers": []
+            }
+        ],
+        "is_event": False
+    },
+    {
+        "name": "Z3002.l5",
+        "logic": [
+            {
+                "item_requirements": [
+                    "wallclimb",
+                    "doublejump",
+                    "airdash",
+                    "ringclimb",
+                    "glasswalk",
+                    "censer",
+                    "rapier",
+                    "rosaryfx",
+                    "whip",
+                    "lamp",
+                    "brokenring"
+                ],
+                "location_requirements": [],
+                "region_requirements": [],
+                "state_modifiers": []
+            }
+        ],
+        "is_event": False
+    },
+    {
+        "name": "Z3002.l6",
+        "logic": [
+            {
+                "item_requirements": [
+                    "wallclimb",
+                    "doublejump",
+                    "airdash",
+                    "ringclimb",
+                    "glasswalk",
+                    "censer",
+                    "rapier",
+                    "rosaryfx",
+                    "whip",
+                    "lamp",
+                    "brokenring"
+                ],
+                "location_requirements": [],
+                "region_requirements": [],
+                "state_modifiers": []
+            }
+        ],
+        "is_event": False
+    },
+    {
+        "name": "Z3004.l5",
+        "logic": [
+            {
+                "item_requirements": [
+                    "wallclimb",
+                    "doublejump",
+                    "airdash",
+                    "ringclimb",
+                    "glasswalk",
+                    "censer",
+                    "rapier",
+                    "rosaryfx",
+                    "whip",
+                    "lamp",
+                    "brokenring"
+                ],
+                "location_requirements": [],
+                "region_requirements": [],
+                "state_modifiers": []
+            }
+        ],
+        "is_event": False
+    },
+    {
+        "name": "Z3007.l5",
+        "logic": [
+            {
+                "item_requirements": [
+                    "wallclimb",
+                    "doublejump",
+                    "airdash",
+                    "ringclimb",
+                    "glasswalk",
+                    "censer",
+                    "rapier",
+                    "rosaryfx",
+                    "whip",
+                    "lamp",
+                    "brokenring"
+                ],
+                "location_requirements": [],
+                "region_requirements": [],
+                "state_modifiers": []
+            }
+        ],
+        "is_event": False
+    },
+    {
+        "name": "Z3008.l11",
+        "logic": [
+            {
+                "item_requirements": [
+                    "wallclimb",
+                    "doublejump",
+                    "airdash",
+                    "ringclimb",
+                    "glasswalk",
+                    "censer",
+                    "rapier",
+                    "rosaryfx",
+                    "whip",
+                    "lamp",
+                    "brokenring"
+                ],
+                "location_requirements": [],
+                "region_requirements": [],
+                "state_modifiers": []
+            }
+        ],
+        "is_event": False
+    },
+    {
+        "name": "Z3012.l6",
+        "logic": [
+            {
+                "item_requirements": [
+                    "wallclimb",
+                    "doublejump",
+                    "airdash",
+                    "ringclimb",
+                    "glasswalk",
+                    "censer",
+                    "rapier",
+                    "rosaryfx",
+                    "whip",
+                    "lamp",
+                    "brokenring"
+                ],
+                "location_requirements": [],
+                "region_requirements": [],
+                "state_modifiers": []
+            }
+        ],
+        "is_event": False
+    },
+    {
+        "name": "Z3014.l8",
+        "logic": [
+            {
+                "item_requirements": [
+                    "wallclimb",
+                    "doublejump",
+                    "airdash",
+                    "ringclimb",
+                    "glasswalk",
+                    "censer",
+                    "rapier",
+                    "rosaryfx",
+                    "whip",
+                    "lamp",
+                    "brokenring"
+                ],
+                "location_requirements": [],
+                "region_requirements": [],
+                "state_modifiers": []
+            }
+        ],
+        "is_event": False
+    },
+    {
+        "name": "Z3016.l1",
+        "logic": [
+            {
+                "item_requirements": [
+                    "wallclimb",
+                    "doublejump",
+                    "airdash",
+                    "ringclimb",
+                    "glasswalk",
+                    "censer",
+                    "rapier",
+                    "rosaryfx",
+                    "whip",
+                    "lamp",
+                    "brokenring"
+                ],
+                "location_requirements": [],
+                "region_requirements": [],
+                "state_modifiers": []
+            }
+        ],
+        "is_event": False
+    },
+    {
+        "name": "Z3017.l0",
+        "logic": [
+            {
+                "item_requirements": [
+                    "wallclimb",
+                    "doublejump",
+                    "airdash",
+                    "ringclimb",
+                    "glasswalk",
+                    "censer",
+                    "rapier",
+                    "rosaryfx",
+                    "whip",
+                    "lamp",
+                    "brokenring"
+                ],
+                "location_requirements": [],
+                "region_requirements": [],
+                "state_modifiers": []
+            }
+        ],
+        "is_event": False
+    },
+    {
+        "name": "Z3018.l13",
+        "logic": [
+            {
+                "item_requirements": [
+                    "wallclimb",
+                    "doublejump",
+                    "airdash",
+                    "ringclimb",
+                    "glasswalk",
+                    "censer",
+                    "rapier",
+                    "rosaryfx",
+                    "whip",
+                    "lamp",
+                    "brokenring"
+                ],
+                "location_requirements": [],
+                "region_requirements": [],
+                "state_modifiers": []
+            }
+        ],
+        "is_event": False
+    },
+    {
+        "name": "Z3020.l0",
+        "logic": [
+            {
+                "item_requirements": [
+                    "wallclimb",
+                    "doublejump",
+                    "airdash",
+                    "ringclimb",
+                    "glasswalk",
+                    "censer",
+                    "rapier",
+                    "rosaryfx",
+                    "whip",
+                    "lamp",
+                    "brokenring"
+                ],
+                "location_requirements": [],
+                "region_requirements": [],
+                "state_modifiers": []
+            }
+        ],
+        "is_event": False
+    },
+    {
+        "name": "Z3024.l4",
+        "logic": [
+            {
+                "item_requirements": [
+                    "wallclimb",
+                    "doublejump",
+                    "airdash",
+                    "ringclimb",
+                    "glasswalk",
+                    "censer",
+                    "rapier",
+                    "rosaryfx",
+                    "whip",
+                    "lamp",
+                    "brokenring"
+                ],
+                "location_requirements": [],
+                "region_requirements": [],
+                "state_modifiers": []
+            }
+        ],
+        "is_event": False
+    },
+    {
+        "name": "Z3024.l5",
+        "logic": [
+            {
+                "item_requirements": [
+                    "wallclimb",
+                    "doublejump",
+                    "airdash",
+                    "ringclimb",
+                    "glasswalk",
+                    "censer",
+                    "rapier",
+                    "rosaryfx",
+                    "whip",
+                    "lamp",
+                    "brokenring"
+                ],
+                "location_requirements": [],
+                "region_requirements": [],
+                "state_modifiers": []
+            }
+        ],
+        "is_event": False
+    },
+    {
+        "name": "Z3027.w0",
+        "logic": [
+            {
+                "item_requirements": [
+                    "wallclimb",
+                    "doublejump",
+                    "airdash",
+                    "ringclimb",
+                    "glasswalk",
+                    "censer",
+                    "rapier",
+                    "rosaryfx",
+                    "whip",
+                    "lamp",
+                    "brokenring"
+                ],
+                "location_requirements": [],
+                "region_requirements": [],
+                "state_modifiers": []
+            }
+        ],
+        "is_event": False
+    },
+    {
+        "name": "Z3101.l4",
+        "logic": [
+            {
+                "item_requirements": [
+                    "wallclimb",
+                    "doublejump",
+                    "airdash",
+                    "ringclimb",
+                    "glasswalk",
+                    "censer",
+                    "rapier",
+                    "rosaryfx",
+                    "whip",
+                    "lamp",
+                    "brokenring"
+                ],
+                "location_requirements": [],
+                "region_requirements": [],
+                "state_modifiers": []
+            }
+        ],
+        "is_event": False
+    },
+    {
+        "name": "Z3105.l2",
+        "logic": [
+            {
+                "item_requirements": [
+                    "wallclimb",
+                    "doublejump",
+                    "airdash",
+                    "ringclimb",
+                    "glasswalk",
+                    "censer",
+                    "rapier",
+                    "rosaryfx",
+                    "whip",
+                    "lamp",
+                    "brokenring"
+                ],
+                "location_requirements": [],
+                "region_requirements": [],
+                "state_modifiers": []
+            }
+        ],
+        "is_event": False
+    },
+    {
+        "name": "Z3107.l6",
+        "logic": [
+            {
+                "item_requirements": [
+                    "wallclimb",
+                    "doublejump",
+                    "airdash",
+                    "ringclimb",
+                    "glasswalk",
+                    "censer",
+                    "rapier",
+                    "rosaryfx",
+                    "whip",
+                    "lamp",
+                    "brokenring"
+                ],
+                "location_requirements": [],
+                "region_requirements": [],
+                "state_modifiers": []
+            }
+        ],
+        "is_event": False
+    },
+    {
+        "name": "Z3107.l8",
+        "logic": [
+            {
+                "item_requirements": [
+                    "wallclimb",
+                    "doublejump",
+                    "airdash",
+                    "ringclimb",
+                    "glasswalk",
+                    "censer",
+                    "rapier",
+                    "rosaryfx",
+                    "whip",
+                    "lamp",
+                    "brokenring"
+                ],
+                "location_requirements": [],
+                "region_requirements": [],
+                "state_modifiers": []
+            }
+        ],
+        "is_event": False
+    },
+    {
+        "name": "Z3110.l16",
+        "logic": [
+            {
+                "item_requirements": [
+                    "wallclimb",
+                    "doublejump",
+                    "airdash",
+                    "ringclimb",
+                    "glasswalk",
+                    "censer",
+                    "rapier",
+                    "rosaryfx",
+                    "whip",
+                    "lamp",
+                    "brokenring"
+                ],
+                "location_requirements": [],
+                "region_requirements": [],
+                "state_modifiers": []
+            }
+        ],
+        "is_event": False
+    },
+    {
+        "name": "Z3111.l2",
+        "logic": [
+            {
+                "item_requirements": [
+                    "wallclimb",
+                    "doublejump",
+                    "airdash",
+                    "ringclimb",
+                    "glasswalk",
+                    "censer",
+                    "rapier",
+                    "rosaryfx",
+                    "whip",
+                    "lamp",
+                    "brokenring"
+                ],
+                "location_requirements": [],
+                "region_requirements": [],
+                "state_modifiers": []
+            }
+        ],
+        "is_event": False
+    },
+    {
+        "name": "Z3114.l15",
+        "logic": [
+            {
+                "item_requirements": [
+                    "wallclimb",
+                    "doublejump",
+                    "airdash",
+                    "ringclimb",
+                    "glasswalk",
+                    "censer",
+                    "rapier",
+                    "rosaryfx",
+                    "whip",
+                    "lamp",
+                    "brokenring"
+                ],
+                "location_requirements": [],
+                "region_requirements": [],
+                "state_modifiers": []
+            }
+        ],
+        "is_event": False
+    },
+    {
+        "name": "Z3115.l1",
+        "logic": [
+            {
+                "item_requirements": [
+                    "wallclimb",
+                    "doublejump",
+                    "airdash",
+                    "ringclimb",
+                    "glasswalk",
+                    "censer",
+                    "rapier",
+                    "rosaryfx",
+                    "whip",
+                    "lamp",
+                    "brokenring"
+                ],
+                "location_requirements": [],
+                "region_requirements": [],
+                "state_modifiers": []
+            }
+        ],
+        "is_event": False
+    },
+    {
+        "name": "Z3116.l9",
+        "logic": [
+            {
+                "item_requirements": [
+                    "wallclimb",
+                    "doublejump",
+                    "airdash",
+                    "ringclimb",
+                    "glasswalk",
+                    "censer",
+                    "rapier",
+                    "rosaryfx",
+                    "whip",
+                    "lamp",
+                    "brokenring"
+                ],
+                "location_requirements": [],
+                "region_requirements": [],
+                "state_modifiers": []
+            }
+        ],
+        "is_event": False
+    },
+    {
+        "name": "Z3118.l6",
+        "logic": [
+            {
+                "item_requirements": [
+                    "wallclimb",
+                    "doublejump",
+                    "airdash",
+                    "ringclimb",
+                    "glasswalk",
+                    "censer",
+                    "rapier",
+                    "rosaryfx",
+                    "whip",
+                    "lamp",
+                    "brokenring"
+                ],
+                "location_requirements": [],
+                "region_requirements": [],
+                "state_modifiers": []
+            }
+        ],
+        "is_event": False
+    },
+    {
+        "name": "Z3120.l5",
+        "logic": [
+            {
+                "item_requirements": [
+                    "wallclimb",
+                    "doublejump",
+                    "airdash",
+                    "ringclimb",
+                    "glasswalk",
+                    "censer",
+                    "rapier",
+                    "rosaryfx",
+                    "whip",
+                    "lamp",
+                    "brokenring"
+                ],
+                "location_requirements": [],
+                "region_requirements": [],
+                "state_modifiers": []
+            }
+        ],
+        "is_event": False
+    },
+    {
+        "name": "Z3122.l5",
+        "logic": [
+            {
+                "item_requirements": [
+                    "wallclimb",
+                    "doublejump",
+                    "airdash",
+                    "ringclimb",
+                    "glasswalk",
+                    "censer",
+                    "rapier",
+                    "rosaryfx",
+                    "whip",
+                    "lamp",
+                    "brokenring"
+                ],
+                "location_requirements": [],
+                "region_requirements": [],
+                "state_modifiers": []
+            }
+        ],
+        "is_event": False
+    },
+    {
+        "name": "Z3123.l4",
+        "logic": [
+            {
+                "item_requirements": [
+                    "wallclimb",
+                    "doublejump",
+                    "airdash",
+                    "ringclimb",
+                    "glasswalk",
+                    "censer",
+                    "rapier",
+                    "rosaryfx",
+                    "whip",
+                    "lamp",
+                    "brokenring"
+                ],
+                "location_requirements": [],
+                "region_requirements": [],
+                "state_modifiers": []
+            }
+        ],
+        "is_event": False
+    },
+    {
+        "name": "Z3124.l0",
+        "logic": [
+            {
+                "item_requirements": [
+                    "wallclimb",
+                    "doublejump",
+                    "airdash",
+                    "ringclimb",
+                    "glasswalk",
+                    "censer",
+                    "rapier",
+                    "rosaryfx",
+                    "whip",
+                    "lamp",
+                    "brokenring"
+                ],
+                "location_requirements": [],
+                "region_requirements": [],
+                "state_modifiers": []
+            }
+        ],
+        "is_event": False
+    },
+    {
+        "name": "Z3127.l0",
+        "logic": [
+            {
+                "item_requirements": [
+                    "wallclimb",
+                    "doublejump",
+                    "airdash",
+                    "ringclimb",
+                    "glasswalk",
+                    "censer",
+                    "rapier",
+                    "rosaryfx",
+                    "whip",
+                    "lamp",
+                    "brokenring"
+                ],
+                "location_requirements": [],
+                "region_requirements": [],
+                "state_modifiers": []
+            }
+        ],
+        "is_event": False
+    },
+    {
+        "name": "Z3201.l10",
+        "logic": [
+            {
+                "item_requirements": [
+                    "wallclimb",
+                    "doublejump",
+                    "airdash",
+                    "ringclimb",
+                    "glasswalk",
+                    "censer",
+                    "rapier",
+                    "rosaryfx",
+                    "whip",
+                    "lamp",
+                    "brokenring"
+                ],
+                "location_requirements": [],
+                "region_requirements": [],
+                "state_modifiers": []
+            }
+        ],
+        "is_event": False
+    },
+    {
+        "name": "Z3201.l13",
+        "logic": [
+            {
+                "item_requirements": [
+                    "wallclimb",
+                    "doublejump",
+                    "airdash",
+                    "ringclimb",
+                    "glasswalk",
+                    "censer",
+                    "rapier",
+                    "rosaryfx",
+                    "whip",
+                    "lamp",
+                    "brokenring"
+                ],
+                "location_requirements": [],
+                "region_requirements": [],
+                "state_modifiers": []
+            }
+        ],
+        "is_event": False
+    },
+    {
+        "name": "Z3204.l2",
+        "logic": [
+            {
+                "item_requirements": [
+                    "wallclimb",
+                    "doublejump",
+                    "airdash",
+                    "ringclimb",
+                    "glasswalk",
+                    "censer",
+                    "rapier",
+                    "rosaryfx",
+                    "whip",
+                    "lamp",
+                    "brokenring"
+                ],
+                "location_requirements": [],
+                "region_requirements": [],
+                "state_modifiers": []
+            }
+        ],
+        "is_event": False
+    },
+    {
+        "name": "Z3205.i0",
+        "logic": [
+            {
+                "item_requirements": [
+                    "wallclimb",
+                    "doublejump",
+                    "airdash",
+                    "ringclimb",
+                    "glasswalk",
+                    "censer",
+                    "rapier",
+                    "rosaryfx",
+                    "whip",
+                    "lamp",
+                    "completering"
+                ],
+                "location_requirements": [],
+                "region_requirements": [],
+                "state_modifiers": []
+            }
+        ],
+        "is_event": False
+    },
+    {
+        "name": "Z3207.l5",
+        "logic": [
+            {
+                "item_requirements": [
+                    "wallclimb",
+                    "doublejump",
+                    "airdash",
+                    "ringclimb",
+                    "glasswalk",
+                    "censer",
+                    "rapier",
+                    "rosaryfx",
+                    "whip",
+                    "lamp",
+                    "brokenring"
+                ],
+                "location_requirements": [],
+                "region_requirements": [],
+                "state_modifiers": []
+            }
+        ],
+        "is_event": False
+    },
+    {
+        "name": "Z3210.l7",
+        "logic": [
+            {
+                "item_requirements": [
+                    "wallclimb",
+                    "doublejump",
+                    "airdash",
+                    "ringclimb",
+                    "glasswalk",
+                    "censer",
+                    "rapier",
+                    "rosaryfx",
+                    "whip",
+                    "lamp",
+                    "brokenring"
+                ],
+                "location_requirements": [],
+                "region_requirements": [],
+                "state_modifiers": []
+            }
+        ],
+        "is_event": False
+    },
+    {
+        "name": "Z3211.l2",
+        "logic": [
+            {
+                "item_requirements": [
+                    "wallclimb",
+                    "doublejump",
+                    "airdash",
+                    "ringclimb",
+                    "glasswalk",
+                    "censer",
+                    "rapier",
+                    "rosaryfx",
+                    "whip",
+                    "lamp",
+                    "brokenring"
+                ],
+                "location_requirements": [],
+                "region_requirements": [],
+                "state_modifiers": []
+            }
+        ],
+        "is_event": False
+    },
+    {
+        "name": "Z3213.l14",
+        "logic": [
+            {
+                "item_requirements": [
+                    "wallclimb",
+                    "doublejump",
+                    "airdash",
+                    "ringclimb",
+                    "glasswalk",
+                    "censer",
+                    "rapier",
+                    "rosaryfx",
+                    "whip",
+                    "lamp",
+                    "brokenring"
+                ],
+                "location_requirements": [],
+                "region_requirements": [],
+                "state_modifiers": []
+            }
+        ],
+        "is_event": False
+    },
+    {
+        "name": "Z3215.l0",
+        "logic": [
+            {
+                "item_requirements": [
+                    "wallclimb",
+                    "doublejump",
+                    "airdash",
+                    "ringclimb",
+                    "glasswalk",
+                    "censer",
+                    "rapier",
+                    "rosaryfx",
+                    "whip",
+                    "lamp",
+                    "brokenring"
+                ],
+                "location_requirements": [],
+                "region_requirements": [],
+                "state_modifiers": []
+            }
+        ],
+        "is_event": False
+    },
+    {
+        "name": "Z3219.l1",
+        "logic": [
+            {
+                "item_requirements": [
+                    "wallclimb",
+                    "doublejump",
+                    "airdash",
+                    "ringclimb",
+                    "glasswalk",
+                    "censer",
+                    "rapier",
+                    "rosaryfx",
+                    "whip",
+                    "lamp",
+                    "brokenring"
+                ],
+                "location_requirements": [],
+                "region_requirements": [],
+                "state_modifiers": []
+            }
+        ],
+        "is_event": False
+    },
+    {
+        "name": "Z3225.l0",
+        "logic": [
+            {
+                "item_requirements": [
+                    "wallclimb",
+                    "doublejump",
+                    "airdash",
+                    "ringclimb",
+                    "glasswalk",
+                    "censer",
+                    "rapier",
+                    "rosaryfx",
+                    "whip",
+                    "lamp",
+                    "brokenring"
+                ],
+                "location_requirements": [],
+                "region_requirements": [],
+                "state_modifiers": []
+            }
+        ],
+        "is_event": False
+    },
+    {
+        "name": "Z3227.l2",
+        "logic": [
+            {
+                "item_requirements": [
+                    "wallclimb",
+                    "doublejump",
+                    "airdash",
+                    "ringclimb",
+                    "glasswalk",
+                    "censer",
+                    "rapier",
+                    "rosaryfx",
+                    "whip",
+                    "lamp",
+                    "brokenring"
+                ],
+                "location_requirements": [],
+                "region_requirements": [],
+                "state_modifiers": []
+            }
+        ],
+        "is_event": False
+    },
+    {
+        "name": "Z3229.l0",
+        "logic": [
+            {
+                "item_requirements": [
+                    "wallclimb",
+                    "doublejump",
+                    "airdash",
+                    "ringclimb",
+                    "glasswalk",
+                    "censer",
+                    "rapier",
+                    "rosaryfx",
+                    "whip",
+                    "lamp",
+                    "brokenring"
+                ],
+                "location_requirements": [],
+                "region_requirements": [],
+                "state_modifiers": []
+            }
+        ],
+        "is_event": False
+    },
+    {
+        "name": "Z3230.l6",
+        "logic": [
+            {
+                "item_requirements": [
+                    "wallclimb",
+                    "doublejump",
+                    "airdash",
+                    "ringclimb",
+                    "glasswalk",
+                    "censer",
+                    "rapier",
+                    "rosaryfx",
+                    "whip",
+                    "lamp",
+                    "brokenring"
+                ],
+                "location_requirements": [],
+                "region_requirements": [],
+                "state_modifiers": []
+            }
+        ],
+        "is_event": False
+    },
+    {
+        "name": "Z3232.l7",
+        "logic": [
+            {
+                "item_requirements": [
+                    "wallclimb",
+                    "doublejump",
+                    "airdash",
+                    "ringclimb",
+                    "glasswalk",
+                    "censer",
+                    "rapier",
+                    "rosaryfx",
+                    "whip",
+                    "lamp",
+                    "brokenring"
+                ],
+                "location_requirements": [],
+                "region_requirements": [],
+                "state_modifiers": []
+            }
+        ],
+        "is_event": False
+    },
+    {
+        "name": "Z3237.l1",
+        "logic": [
+            {
+                "item_requirements": [
+                    "wallclimb",
+                    "doublejump",
+                    "airdash",
+                    "ringclimb",
+                    "glasswalk",
+                    "censer",
+                    "rapier",
+                    "rosaryfx",
+                    "whip",
+                    "lamp",
+                    "brokenring"
+                ],
+                "location_requirements": [],
+                "region_requirements": [],
+                "state_modifiers": []
+            }
+        ],
+        "is_event": False
+    },
+    {
+        "name": "Z3239.w0",
+        "logic": [
+            {
+                "item_requirements": [
+                    "wallclimb",
+                    "doublejump",
+                    "airdash",
+                    "ringclimb",
+                    "glasswalk",
+                    "censer",
+                    "rapier",
+                    "rosaryfx",
+                    "whip",
+                    "lamp",
+                    "brokenring"
+                ],
+                "location_requirements": [],
+                "region_requirements": [],
+                "state_modifiers": []
+            }
+        ],
+        "is_event": False
+    },
+    {
+        "name": "Z3602.l0",
+        "logic": [
+            {
+                "item_requirements": [
+                    "wallclimb",
+                    "doublejump",
+                    "airdash",
+                    "ringclimb",
+                    "glasswalk",
+                    "censer",
+                    "rapier",
+                    "rosaryfx",
+                    "whip",
+                    "lamp",
+                    "brokenring"
+                ],
+                "location_requirements": [],
+                "region_requirements": [],
+                "state_modifiers": []
+            }
+        ],
+        "is_event": False
+    },
+    {
+        "name": "Z3603.l5",
+        "logic": [
+            {
+                "item_requirements": [
+                    "wallclimb",
+                    "doublejump",
+                    "airdash",
+                    "ringclimb",
+                    "glasswalk",
+                    "censer",
+                    "rapier",
+                    "rosaryfx",
+                    "whip",
+                    "lamp",
+                    "brokenring"
+                ],
+                "location_requirements": [],
+                "region_requirements": [],
+                "state_modifiers": []
+            }
+        ],
+        "is_event": False
+    },
+    {
+        "name": "Z3605.l0",
+        "logic": [
+            {
+                "item_requirements": [
+                    "wallclimb",
+                    "doublejump",
+                    "airdash",
+                    "ringclimb",
+                    "glasswalk",
+                    "censer",
+                    "rapier",
+                    "rosaryfx",
+                    "whip",
+                    "lamp",
+                    "brokenring"
+                ],
+                "location_requirements": [],
+                "region_requirements": [],
+                "state_modifiers": []
+            }
+        ],
+        "is_event": False
+    },
+    {
+        "name": "Z3607.l2",
+        "logic": [
+            {
+                "item_requirements": [
+                    "wallclimb",
+                    "doublejump",
+                    "airdash",
+                    "ringclimb",
+                    "glasswalk",
+                    "censer",
+                    "rapier",
+                    "rosaryfx",
+                    "whip",
+                    "lamp",
+                    "brokenring"
                 ],
                 "location_requirements": [],
                 "region_requirements": [],

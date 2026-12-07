@@ -46,7 +46,7 @@ item_list: List[Blas2Item] = [
     Blas2Item("Miniature Pincushion", IC.filler, "RB26"),
     Blas2Item("Chisel-Engraved Wounds", IC.filler, "RB27"),
 
-    # Rosary Beads (DLC)
+    # Rosary Beads (Mea Culpa)
     Blas2Item("Raven Amulet", IC.filler, "RB101"),
     Blas2Item("Blood-stained Chain Link", IC.filler, "RB102"),
     Blas2Item("Traitor's Gaze", IC.filler, "RB103"),
@@ -73,7 +73,7 @@ item_list: List[Blas2Item] = [
     Blas2Item("Mirabras of the Return to Port", IC.progression, "PR17"),
     Blas2Item("Peteneras to the Burial of the Lights", IC.useful, "PR18"),
 
-    # Prayers (DLC)
+    # Prayers (Mea Culpa)
     Blas2Item("Prayer of the Penitent One", IC.progression, "PR101", 0),
     Blas2Item("Carcelera of Tender Relief", IC.progression, "PR102"),
     Blas2Item("Soleá of Excommunication", IC.useful, "PR103"),
@@ -83,6 +83,12 @@ item_list: List[Blas2Item] = [
     Blas2Item("Rondeña to the Unyielding Pledge", IC.progression, "PR107"),
     Blas2Item("Bleeding Chalice", IC.progression, "PR108"),
     Blas2Item("Temple of the Three Winds", IC.useful, "PR109"),
+
+    # Prayers (The Third Sin)
+    Blas2Item("Carcelera of Bitter Blood", IC.progression, "PR201"),
+    Blas2Item("Garrotín of the Forgotten Ones", IC.useful, "PR202"),
+    Blas2Item("Vidalita of the Blind Eyes", IC.useful, "PR203"),
+    Blas2Item("Jaleo of the Injured Dawn", IC.useful, "PR204"),
 
     # Figurines
     Blas2Item("The Anointed One", IC.filler, "FG01"),
@@ -121,7 +127,7 @@ item_list: List[Blas2Item] = [
     Blas2Item("Crisanta", IC.filler, "FG44", 0),
     Blas2Item("Cobijada Mayor", IC.filler, "FG45"),
 
-    # Figurines (DLC)
+    # Figurines (Mea Culpa)
     Blas2Item("The Oblivion", IC.filler, "FG101"),
     Blas2Item("The Mercy", IC.filler, "FG102"),
     Blas2Item("The Sisters", IC.filler, "FG103"),
@@ -135,6 +141,17 @@ item_list: List[Blas2Item] = [
     Blas2Item("The Crying", IC.filler, "FG111"),
     Blas2Item("The Liberated", IC.progression, "FG112"),
     Blas2Item("The Aide", IC.filler, "FG113"),
+
+    # Figurines (The Third Sin)
+    Blas2Item("Eliseo", IC.filler, "FG201"),
+    Blas2Item("The Ascension", IC.filler, "FG202"),
+    Blas2Item("The Judicious One", IC.filler, "FG203"),
+    Blas2Item("Crescencia", IC.filler, "FG204"),
+    Blas2Item("The Perfidy", IC.filler, "FG205"),
+    Blas2Item("The Grief", IC.filler, "FG206"),
+    Blas2Item("Cartography of the Bones", IC.filler, "FG207"),
+    Blas2Item("Inner Voice", IC.filler, "FG208"),
+    Blas2Item("Lady of the Mist", IC.filler, "FG209"),
 
     # Quest Items
     Blas2Item("Tears of Sap", IC.progression, "QI01", 0),
@@ -180,7 +197,7 @@ item_list: List[Blas2Item] = [
     Blas2Item("Steely Battle Lance", IC.useful, "QI70", 0),
     Blas2Item("Remembrance of Crisanta", IC.filler, "QI71"),
 
-    # Quest Items (DLC)
+    # Quest Items (Mea Culpa)
     Blas2Item("Mud Key", IC.progression, "QI101"),
     Blas2Item("Ceramic Key", IC.progression, "QI103"),
     Blas2Item("Mea Culpa Hilt", IC.filler, "QI104", 0),
@@ -189,11 +206,36 @@ item_list: List[Blas2Item] = [
     Blas2Item("Beatus Lacrimatorio", IC.useful, "QI111", 0),
     Blas2Item("Lump of Gold", IC.progression, "GL", 20),
 
+    # Quest Items (The Third Sin)
+    Blas2Item("Camafeo of Sister Captive", IC.filler, "QI112"),
+    Blas2Item("Brother Asterion's Mask", IC.filler, "QI113"),
+    Blas2Item("Lamp of the Whisper of the Mist", IC.progression, "QI201"),
+    #Blas2Item("Broken Ring of Sealed Eyes", IC.progression, "QI202", 0),
+    #Blas2Item("Broken Ring of Sealed Lips", IC.progression, "QI203", 0),
+    #Blas2Item("Piece of cracked ceramic", IC.useful, "QI204", 0),
+    #Blas2Item("Ceramic Offering", IC.useful, "QI205", 0),
+    #Blas2Item("Piece of rusted silver", IC.useful, "QI207", 0),
+    #Blas2Item("Silver Offering", IC.useful, "QI208", 0),
+    #Blas2Item("Old Piece of Gold", IC.useful, "QI210", 0),
+    #Blas2Item("Gold Offering", IC.useful, "QI211", 0),
+    #Blas2Item("Fragment of Leg of Virtue", IC.filler, "QI213", 0),
+    #Blas2Item("Urn of the Penitent of Virtue", IC.filler, "QI214", 0),
+    #Blas2Item("Complete Ring of the Perfidy", IC.progression, "QI215", 0),
+    #Blas2Item("Fragment of Helm of Virtue", IC.filler, "QI216", 0),
+    #Blas2Item("Fragment of Breastplate of Virtue", IC.filler, "QI217", 0),
+    Blas2Item("Crescencia's Veil", IC.filler, "QI218"),
+    Blas2Item("Ceramic Offering", IC.useful, "CO", 4),
+    Blas2Item("Fragment of Virtue", IC.filler, "FV", 3),
+    Blas2Item("Gold Offering", IC.useful, "GO", 4),
+    Blas2Item("Ring of the Perfidy", IC.progression, "RP", 2),
+    Blas2Item("Silver Offering", IC.useful, "SO", 4),
+
     # Weapons
     Blas2Item("Veredicto", IC.progression, "Censer", 3),
     Blas2Item("Ruego Al Alba", IC.progression, "RosaryBlade", 3),
     Blas2Item("Sarmiento & Centella", IC.progression, "Rapier", 3),
     Blas2Item("Mea Culpa", IC.progression, "MeaCulpa", 2), # (DLC)
+    Blas2Item("Embrujo", IC.progression, "Whip", 2), # (The Third Sin)
 
     # Abilities
     Blas2Item("Ivy of Ascension", IC.progression, "WallClimb"),
@@ -209,7 +251,8 @@ item_list: List[Blas2Item] = [
     Blas2Mark("Marks of Martyrdom (3)", IC.useful, "MM|3", 4, 8),
     Blas2Mark("Marks of Martyrdom (2)", IC.useful, "MM|2", 3, 10),
     Blas2Mark("Marks of Martyrdom (1)", IC.useful, "MM|1", 35, 17),
-    Blas2Item("Mark of the Preceptor", IC.useful, "MP|1", 14), # (DLC)
+    Blas2Item("Mark of the Preceptor", IC.useful, "MP|1", 14), # (Mea Culpa)
+    Blas2Item("Mark of the Embrujo", IC.useful, "ME|1", 19), # (The Third Sin)
     Blas2Item("Tears of Atonement (10000)", IC.filler, "TA|10000", 1),
     Blas2Item("Tears of Atonement (5000)", IC.filler, "TA|5000", 7),
     Blas2Item("Tears of Atonement (3500)", IC.filler, "TA|3500", 3),

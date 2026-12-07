@@ -155,7 +155,7 @@ class Blasphemous2World(World):
         }
 
         slot_data = {
-            "worldVersion": "1.2.0",
+            "worldVersion": self.world_version.as_simple_string(),
             "settings": settings,
             "ending": self.options.ending.value
         }
