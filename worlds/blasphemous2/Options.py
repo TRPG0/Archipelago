@@ -1,5 +1,5 @@
 from dataclasses import dataclass
-from Options import Choice, Toggle, DefaultOnToggle, Range, PerGameCommonOptions, Visibility
+from Options import Choice, Toggle, DefaultOnToggle, Range, PerGameCommonOptions, Visibility, DeathLink
 from typing import Dict, Any
 
 
@@ -103,6 +103,15 @@ class ShuffleCherubs(DefaultOnToggle):
     display_name = "Shuffle Cherubs"
 
 
+class Blas2DeathLink(DeathLink):
+    """
+    When you die, everyone dies. The reverse is also true.
+
+    If killed by death link, guilt fragments will not appear.
+
+    This option can be changed later.
+    """
+
 #class ExcludeLongQuests(Toggle):
 #    """
 #    Automatically exclude locations from quests that take a long time to complete.
@@ -127,6 +136,7 @@ class Blasphemous2Options(PerGameCommonOptions):
     martyrdom_xp: MartyrdomXP
     add_penitence_rewards: AddPenitenceRewards
     shuffle_cherubs: ShuffleCherubs
+    death_link: Blas2DeathLink
     #exclude_long_quests: ExcludeLongQuests
     #exclude_shops: ExcludeShops
 

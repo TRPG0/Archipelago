@@ -150,6 +150,7 @@ class Blasphemous2World(World):
             "MartyrdomExperience": self.options.martyrdom_xp.value,
             "AddPenitenceRewards": self.options.add_penitence_rewards.value,
             "ShuffleCherubs": self.options.shuffle_cherubs.value,
+            "DeathLink": self.options.death_link.value,
             #"ShuffleLongQuests": bool(not self.options.exclude_long_quests.value),
             #"ShuffleShops": bool(not self.options.exclude_shops.value),
         }

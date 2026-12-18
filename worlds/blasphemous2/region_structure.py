@@ -1640,8 +1640,9 @@ locations = [
         "logic": [
             {
                 "item_requirements": [
-                    "doublejump",
-                    "censer"
+                    "wallclimb",
+                    "censerfx",
+                    "rapierfx"
                 ],
                 "location_requirements": [],
                 "region_requirements": [],
@@ -1678,8 +1679,9 @@ locations = [
         "logic": [
             {
                 "item_requirements": [
-                    "doublejump",
-                    "censer"
+                    "wallclimb",
+                    "censerfx",
+                    "rapierfx"
                 ],
                 "location_requirements": [],
                 "region_requirements": [],
@@ -2431,7 +2433,8 @@ locations = [
                     "wallclimb",
                     "glasswalk",
                     "doublejump",
-                    "censer"
+                    "censer",
+                    "rosaryfx"
                 ],
                 "location_requirements": [],
                 "region_requirements": [],
@@ -2995,7 +2998,8 @@ locations = [
                     "rosaryfx",
                     "meaculpa",
                     "mudkey",
-                    "ceramickey"
+                    "ceramickey",
+                    "goldfigures4"
                 ],
                 "location_requirements": [],
                 "region_requirements": [],
@@ -3315,6 +3319,7 @@ locations = [
                     "doublejump",
                     "airdash",
                     "ringclimb",
+                    "glasswalk",
                     "rosaryfx",
                     "censer",
                     "rapier"
@@ -4254,7 +4259,9 @@ locations = [
             {
                 "item_requirements": [
                     "censer",
-                    "rapier"
+                    "rapier",
+                    "doublejump",
+                    "airdash"
                 ],
                 "location_requirements": [],
                 "region_requirements": [],

@@ -43,7 +43,7 @@ class Blas2Rules:
             "cante": self.chantcante,
 
             # Figures
-            #"goldfigures": self.goldfigures,
+            "goldfigures4": lambda state: self.goldfigures(state, 4),
             #"": self.figureliberated,
 
             # Quest Items
@@ -210,6 +210,10 @@ class Blas2Rules:
 
     def chantcante(self, state: CollectionState) -> bool:
         return state.has("Cante Jondo of the Polluted Heart", self.player)
+
+    # Figures
+    def goldfigures(self, state: CollectionState, count: int) -> bool:
+        return state.count_from_list_unique({"Cierzo", "Gregal", "Lebeche", "Jaloque"}, self.player) >= count
 
     # Quest Items
     def regulacloth(self, state: CollectionState) -> bool:
