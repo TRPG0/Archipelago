@@ -140,6 +140,8 @@ class Blasphemous2World(World):
                 else:
                     multiworld.completion_condition[self.player] = blas2_logic.load_rule(l)
 
+        self.get_location(location_names["Z2904.i0"]).place_locked_item(self.create_item("Ring of the Perfidy"))
+
 
     def fill_slot_data(self) -> Dict[str, Any]:
         settings = {
