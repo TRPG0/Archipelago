@@ -1576,6 +1576,7 @@ locations = [
         "logic": [
             {
                 "item_requirements": [
+                    "wallclimb",
                     "doublejump"
                 ],
                 "location_requirements": [],

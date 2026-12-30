@@ -227,7 +227,7 @@ item_list: List[Blas2Item] = [
     Blas2Item("Ceramic Offering", IC.useful, "CO", 4),
     Blas2Item("Fragment of Virtue", IC.filler, "FV", 3),
     Blas2Item("Gold Offering", IC.useful, "GO", 4),
-    Blas2Item("Ring of the Perfidy", IC.progression, "RP", 2),
+    Blas2Item("Ring of the Perfidy", IC.progression, "RP", 1),
     Blas2Item("Silver Offering", IC.useful, "SO", 4),
 
     # Weapons
